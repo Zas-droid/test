@@ -1,0 +1,13 @@
+# Vivado generated ? ignore large folders
+test/vivado/test.cache/
+test/vivado/test.hw/
+test/vivado/test.ip_user_files/
+test/vivado/test.runs/
+test/vivado/test.sim/
+
+# From gen ? ignore everything except hdl wrapper
+test/vivado/test.gen/sources_1/bd/design_1/hw_handoff/
+test/vivado/test.gen/sources_1/bd/design_1/ip/
+test/vivado/test.gen/sources_1/bd/design_1/ipshared/
+test/vivado/test.gen/sources_1/bd/design_1/sim/
+test/vivado/test.gen/sources_1/bd/design_1/synth/
